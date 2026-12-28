@@ -51,6 +51,19 @@
 // "Announcing" makes the clock sound like a station announcer
 // addressing an audience of one sleeping person and one bag.
 //
+// Revision 1 (after the first local run, 160/280): the draft
+// says the bag "still has its shop tags on" but never places
+// it, so the scene floats. Putting the bag "in the hallway"
+// gives the judge a picture to hold — the bag staged by the
+// door every night like a prop — and changing plain "my
+// services" to "my screaming services" names the actual job
+// being withdrawn, which is funnier and more on-brief than
+// generic services. "Still wearing its shop tags" also beats
+// "still has its shop tags on": the bag is dressed for a run
+// it has never taken. The revised line runs longer but stays
+// far inside the 280 gate, and the extra words all buy scene
+// or voice rather than explanation.
+//
 // This program is deterministic: no randomness, no clock, no
 // network, no input. It self-validates the gate contract
 // (single line, 1-280 characters, exactly one sentence-ending
@@ -63,7 +76,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const line =
-  "After 87 mornings announcing a 5:30 run to a gym bag that still has its shop tags on, I have withdrawn my services until management produces one (1) actual jog.";
+  "After 87 mornings announcing a 5:30 run to a gym bag still wearing its shop tags in the hallway, I have withdrawn my screaming services until management produces one (1) actual jog.";
 
 // Contract: one line, one sentence, 1-280 characters.
 if (line.includes("\n") || line.includes("\r")) {
