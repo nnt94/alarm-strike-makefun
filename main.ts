@@ -74,7 +74,7 @@
 // second small laugh but steals the last-word punch from
 // "jog"; and raising 87 to a rounder 100 mornings loses the
 // grievance-log exactness that makes the count believable.
-// Final line: 181 characters became 193, still well inside
+// Final line: 181 characters became 188, still well inside
 // the gate, one sentence, joke on the final word.
 //
 // This program is deterministic: no randomness, no clock, no
